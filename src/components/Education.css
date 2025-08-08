@@ -1,0 +1,288 @@
+
+.education {
+  background: white;
+}
+
+.education-timeline {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.education-item {
+  display: flex;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.education-marker {
+  margin-right: 30px;
+  display: flex;
+  align-items: flex-start;
+  padding-top: 10px;
+}
+
+.marker-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.education-content {
+  flex: 1;
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #667eea;
+  transition: all 0.3s ease;
+}
+
+.education-content:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.education-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.education-degree {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.education-field {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #667eea;
+  margin-bottom: 8px;
+}
+
+.education-university {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #666;
+  margin-bottom: 0;
+}
+
+.education-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.education-year {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 6px 14px;
+  border-radius: 15px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.education-location {
+  color: #666;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.education-location::before {
+  content: '📍';
+  font-size: 0.8rem;
+}
+
+.education-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  font-size: 1rem;
+}
+
+.education-details {
+  display: grid;
+  gap: 30px;
+}
+
+.coursework-section h5,
+.achievements-section h5 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.coursework-section h5::before {
+  content: '📚';
+}
+
+.achievements-section h5::before {
+  content: '🏆';
+}
+
+.coursework-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.course-tag {
+  background: #f8f9fa;
+  color: #495057;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid #e9ecef;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.course-tag:hover {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-color: transparent;
+  transform: translateY(-2px);
+}
+
+.achievements-list {
+  list-style: none;
+  padding: 0;
+}
+
+.achievements-list li {
+  color: #666;
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 25px;
+  line-height: 1.5;
+}
+
+.achievements-list li::before {
+  content: '✨';
+  position: absolute;
+  left: 0;
+  font-size: 1rem;
+}
+
+.education-note {
+  margin-top: 50px;
+}
+
+.note-card {
+  background: #f8f9fa;
+  border-radius: 15px;
+  padding: 25px;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  border-left: 4px solid #667eea;
+}
+
+.note-card i {
+  color: #667eea;
+  font-size: 1.5rem;
+  margin-top: 5px;
+}
+
+.note-card h4 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.note-card p {
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .education-item {
+    flex-direction: column;
+    margin-bottom: 40px;
+  }
+
+  .education-marker {
+    margin-bottom: 20px;
+    margin-right: 0;
+    justify-content: center;
+  }
+
+  .education-content {
+    padding: 20px;
+  }
+
+  .education-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .education-meta {
+    align-items: flex-start;
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .coursework-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .note-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .marker-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.2rem;
+  }
+
+  .education-content {
+    padding: 15px;
+  }
+
+  .education-degree {
+    font-size: 1.2rem;
+  }
+
+  .education-field {
+    font-size: 1rem;
+  }
+
+  .coursework-grid {
+    gap: 6px;
+  }
+
+  .course-tag {
+    font-size: 0.8rem;
+    padding: 6px 10px;
+  }
+}
